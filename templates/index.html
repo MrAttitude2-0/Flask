@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Flask demo</title>
+    {% include "components/navbar.html" %}
+</head>
+<body>
+    {% block content %}
+
+    {% endblock %}
+    <h1> {{fn | upper }} {{ln | lower}} is studing flask</h1>
+    <h3>{{c}}</h3>
+    <h2>{{age}}</h2>
+    <p>total : {{p*q}}</p>
+    {% if a > b %}
+    <p>{{a}} is largest </p>
+    {% elif b > a%}
+    <p>{{b}} is largest </p>
+    {% else %}
+    <p>{{a}} and {{b}} are equal </p>
+    {% endif %}
+    {% for a in colors %}
+    <p>{{a}}</p>
+    {% endfor %}
+</body>
+</html>
